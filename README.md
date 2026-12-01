@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o José!
 
-Estudante do **3º ano do Ensino Médio (SESI)** e cursando o **2º ano do Curso Técnico em Desenvolvimento de Sistemas (SENAI)**.  
+Cursando o 1º ano do bacharelado em Ciência da Computação na FACEF.  
 Sou um entusiasta da tecnologia focado em **Desenvolvimento Backend**. Minha jornada combina a lógica da programação com a prática da robótica competitiva.
 
 Atualmente, meu objetivo é construir uma carreira sólida em backend, mas também tenho experiências práticas com **robótica** e **visão computacional**.
@@ -22,8 +22,8 @@ Enquanto membro da equipe **SESI FranRobots**, adquiri experiência prática em 
 
 * **Área de atuação:** Desenvolvimento de firmware para **ESP32** (C++), implementação de Machine Learning (Edge Impulse) com visão computacional (MicroPython) na **OpenMV**.
 * **Marco da Carreira:**
-    * 🥉 3º Lugar na etapa Nacional da RoboCup (Vitória-ES).
-    * 🇨🇦 Vaga para o Pan Americano da RoboCup (Canadá)
+    * 🥉 3º Lugar na etapa Nacional da RoboCup (Vitória-ES);
+    * 🇨🇦 Participação no Pan Americano da RoboCup (Brampton - Canadá).
 ---
 
 ## Tecnologias e ferramentas
