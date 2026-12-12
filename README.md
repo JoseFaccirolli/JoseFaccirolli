@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o José!
 
-Cursando o 1º ano do bacharelado em Ciência da Computação na FACEF.  
+Técnico em Desenvolvimento de Sistemas pelo SENAI. 
 Sou um entusiasta da tecnologia focado em **Desenvolvimento Backend**. Minha jornada combina a lógica da programação com a prática da robótica competitiva.
 
 Atualmente, meu objetivo é construir uma carreira sólida em backend, mas também tenho experiências práticas com **robótica** e **visão computacional**.
